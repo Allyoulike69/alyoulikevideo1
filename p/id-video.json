@@ -4530,6 +4530,15 @@
             "episodeImages": {
                 "0": "https://i.ibb.co.com/fVB4tbsj/Sagurare-Otome-The-Animation-Vol-1-mp4-snapshot-08-36-2018-08-11-08-16-09-dtp1280x720sq80w-w300.webp"
             }
+        },
+         "Tsuma Netori Ryoujoku Rinne.html": {
+            "link": "Tsuma Netori Ryoujoku Rinne.html",
+            "videoIds": [
+                "MiOxitJxP"
+            ],
+            "episodeImages": {
+                "0": "https://i.ibb.co.com/Kx9GHfnm/Tsuma-Netori-Ryoujoku-Rinne-01-mp4-snapshot-00-27-2018-03-16-04-55-39-dtp1280x720sq80w-w300.webp"
+            }
         }
     }
 }
