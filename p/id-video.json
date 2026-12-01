@@ -4539,6 +4539,21 @@
             "episodeImages": {
                 "0": "https://i.ibb.co.com/Kx9GHfnm/Tsuma-Netori-Ryoujoku-Rinne-01-mp4-snapshot-00-27-2018-03-16-04-55-39-dtp1280x720sq80w-w300.webp"
             }
+        },
+        "Gakuen de Jikan yo Tomare.html": {
+            "link": "Gakuen de Jikan yo Tomare.html",
+            "videoIds": [
+                "x3lYoFlIc",
+                "HlmIWMaPs",
+                "TRY64avAI",
+                "v1BAuqljd"
+            ],
+            "episodeImages": {
+                "0": "https://i.ibb.co.com/3ywyyNYF/gakuendejikanyotomare11-dtp1280x720sq80w-w300.webp",
+                "1": "https://i.ibb.co.com/LXZ5cRzC/gakuendejikanyotomare12-dtp1280x720sq80w-w300.webp",
+                "2": "https://i.ibb.co.com/8gn26NGn/gakuendejikanyotomare13-dtp1280x720sq80w-w300.webp",
+                "3": "https://i.ibb.co.com/rKVmc8XY/gakuendejikanyotomare14-dtp1280x720sq80w-w300.webp"
+            }
         }
     }
 }
