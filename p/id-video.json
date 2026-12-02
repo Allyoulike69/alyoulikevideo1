@@ -4573,6 +4573,17 @@
                 "4": "https://i.ibb.co/RGq9nmKt/Mesu-Kyoushi-4-Kegasareta-Kyoudan-Vol-5-mp4-snapshot-11-49-2020-08-01-08-32-05-dtp1280x720sq80w-w30.webp",
                 "5": "https://i.ibb.co/q35yJbgq/Mesu-Kyoushi-4-Kegasareta-Kyoudan-Vol-6-mp4-snapshot-03-50-2020-09-26-10-51-20-dtp1280x720sq80w-w30.webp"
             }
+        },
+        "Hamehara.html": {
+            "link": "Hamehara.html",
+            "videoIds": [
+                "5wDuUOu6M",
+                "5gotEo0o2"
+            ],
+            "episodeImages": {
+                "0": "https://i.ibb.co/fVXss3Z1/hamehara-1-mkv-snapshot-05-25-2026-07-05-01-47-34-dtp1280x720sq80w-w300.webp",
+                "1": "https://i.ibb.co/1YXyp2sn/hamehara-2-preview-154-dtp1280x720sq85w-w300.webp"
+            }
         }
     }
 }
