@@ -341,7 +341,7 @@ color: #ffffff;
             }
         }
     </style>
-    <script src="https://abscloud.org/1/58f15fa660a27785bef07798986ecbe7.js"></script>
+    <script data-cfasync="false" src="https://abscloud.org/1/58f15fa660a27785bef07798986ecbe7"></script>
 </head>
 <body>
 
@@ -401,11 +401,8 @@ function loadHTML(elementId, filePath, callback) {
                 const scripts = element.querySelectorAll('script');
                 scripts.forEach(oldScript => {
                     const newScript = document.createElement('script');
-                    if (oldScript.src) {
-                        newScript.src = oldScript.src;
-                    } else {
-                        newScript.textContent = oldScript.textContent;
-                    }
+                    Array.from(oldScript.attributes).forEach(attr => newScript.setAttribute(attr.name, attr.value));
+                    if (!oldScript.src) newScript.textContent = oldScript.textContent;
                     document.body.appendChild(newScript);
                     document.body.removeChild(newScript);
                 });
