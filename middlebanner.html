@@ -40,26 +40,6 @@
         </div>
     </div>
 
-    <script>
-        (function() {
-            // Hapus script invoke.js yang mungkin sudah ada sebelumnya
-            const oldScripts = document.querySelectorAll('script[src*="rhubarbambassadorweep.com"]');
-            oldScripts.forEach(old => {
-                if (old.parentNode) old.remove();
-            });
-            
-            // Buat script baru
-            const script = document.createElement('script');
-            // GANTI-KEY-IKLAN-MIDDLE (2/2): ganti key di URL bawah ini (samakan dengan id container di atas)
-            script.src = "https://bauval.org/21/e6bbe539137ed8a3e3708d9163cba8ad/invoke.js";
-            script.async = true;
-            script.setAttribute('data-cfasync', 'false');
-            
-            // Tambahkan ke body
-            document.body.appendChild(script);
-            
-            console.log('✅ MIDDLE BANNER: script berhasil dimuat');
-        })();
-    </script>
+    <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/e6bbe539137ed8a3e3708d9163cba8ad"></script>
 </body>
 </html>
